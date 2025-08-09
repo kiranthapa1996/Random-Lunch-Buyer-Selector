@@ -1,0 +1,21 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Lunch Buyer</title>
+</head>
+<body>
+    
+</body>
+<script>
+    function lunchBuyer(names){
+        var noOfPeoples=names.length;
+        var randomPeople=Math.floor(Math.random()*noOfPeoples);
+        var randomChoice=(names[randomPeople]);
+        return randomChoice+" "+ "will buy food for us.";
+    }
+
+    console.log(lunchBuyer(["Kiran","Sulav","Bigyan","Krishna","Renusha"]));
+</script>
+</html>
